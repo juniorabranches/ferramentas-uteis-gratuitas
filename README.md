@@ -176,6 +176,7 @@ Hive | O primeiro serviço ilimitado de armazenamento em nuvem do mundo .
 Invoice to me | Gerador gratuito de invoices.
 Free Invoice Generator | Outro gerador gratuito de invoices.
 Slimvoice | Invoices absurdamente simples.
+Freela Clara | Calculadora de preço, gerador de orçamento, recibo e contrato de prestação de serviços em PDF para freelancers e MEIs. Sem login; a versão gratuita inclui calculadora e PDFs com marca, e o Pro (sem marca, contrato e relatório de preço) é upgrade opcional de pagamento único. | https://freela-clara.deed.page/
 
 >GERADORES DE NOMES PARA NEGÓCIOS E PROJETOS
 
